@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+             background-color: rgb(142, 109, 109);
+              display: flex;
+              flex-direction: column;
+              justify-content: center;
+        }
+        .container{
+            background-color: rgb(186, 167, 167);
+            display: flex;
+            flex-direction: column;
+             justify-content: center;
+            width: 350px;
+            height: 300px;
+            border-radius: 15px;
+            border: none;
+            align-items: center;
+            align-self: center;
+
+        }
+        #dice{
+            height: 150px;
+            width: 150px;
+        }
+        h1{
+            font-size: 50px;
+            color: white;
+            text-align: center;
+            padding-top: 30px;
+        }
+        button{
+            border-radius: 10px;
+            height: 40px;
+            width: 200px;
+            color:white;
+            background-color: rgb(90, 60, 60);
+            font-size: 19px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dice Roller</h1>
+    <div class="container">
+    <img src="./images/dice1.png" id="dice">
+    <button onclick="rollDice()">Press Button</button>
+    </div>
+    <script>
+        const rolldiceimg= document.getElementById("dice");
+
+
+        function rollDice(){
+        min = 1;
+        max = 7;
+        const randomNumber = Math.floor(Math.random() * (max - min)) + min;
+        
+            if (randomNumber==1){
+                rolldiceimg.src="./images/dice1.png"
+            }else if(randomNumber==2){
+                rolldiceimg.src="./images/dice2.png"
+            }else if (randomNumber==3){
+                rolldiceimg.src="./images/dice3.png"
+            }else if (randomNumber==4){
+                rolldiceimg.src="./images/dice4.png"
+            }else if (randomNumber==5){
+                rolldiceimg.src="./images/dice5.png"
+            }else{
+                rolldiceimg.src="./images/dice6.png"
+            }
+        }
+        
+    </script>
+</body>
+</html>
